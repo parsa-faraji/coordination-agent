@@ -1,5 +1,9 @@
 # Coordination Agent
 
+[![CI/CD](https://github.com/parsa-faraji/coordination-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/parsa-faraji/coordination-agent/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-blue.svg)](https://www.typescriptlang.org/)
+
 **Personal coordination layer: communication chaos to task clarity.**
 
 A single-tenant agent that ingests communications from all channels, builds a persistent context model, and surfaces everything as actionable tasks in one unified interface. Responses route back through the originating channel.
